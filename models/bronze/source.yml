@@ -1,0 +1,22 @@
+version: 2
+
+sources:
+  - name: airbnb_src
+    database: airbnb_db
+    schema: bronze
+    tables:
+      - name: listings 
+      - name: bookings
+      - name: calendar
+      - name: guests
+      - name: hosts
+      - name: transactions
+      - name: reviews
+
+ 
+ 
+ 
+
+
+
+  
